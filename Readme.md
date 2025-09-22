@@ -1,4 +1,4 @@
-This programm is aim to your computer screenshot.
+This program is aim to your computer screenshot.
 
 Usage Guide:
 

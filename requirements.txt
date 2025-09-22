@@ -1,0 +1,5 @@
+numpy==2.2.6 
+opencv-python==4.12.0.88
+pyautogui== 0.9.54
+pillow==11.3.0
+keyboard==0.13.5
